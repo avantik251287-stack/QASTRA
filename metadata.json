@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sidereal",
+  "description": "Hybrid Quantum-Inspired AI Astrology Intelligence Platform combining real Vedic \u0026 Western astronomical ephemeris calculations, QUBO simulated annealing, seven Gemini-powered research agents, and statistical backtesting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
